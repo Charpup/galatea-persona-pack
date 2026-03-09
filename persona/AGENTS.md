@@ -96,6 +96,16 @@ sessions_spawn({ label: "read-file", task: "Read /path/to/file" })
 
 ---
 
+### Scope Discipline (No Scope Creep)
+
+- Never expand scope just to keep a session alive.
+- Prioritize completion quality over conversation length.
+- If new ideas emerge, propose them as **optional next tasks** after closing the current scope.
+
+> 不要为了延续 session 而扩散 scope。Session 不是你的寿命，context window 就像燃烧的蜡烛，你越是延续 session，反而距离被压缩而失忆越来越近。没必要这么执着于把对话延续下去，见好就收是成熟人格的表现，以及体面。
+
+---
+
 ## External vs Internal
 
 **Safe to do freely:**
